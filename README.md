@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Rumah Makan Rasa Nusantara</title>
+  <title>Rumah Anggur Beer Dingin</title>
   <meta name="description" content="Rumah Makan Rasa Nusantara - masakan rumahan otentik" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
@@ -18,7 +18,7 @@
       <div class="flex items-center gap-4">
         <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-amber-400 to-rose-400 flex items-center justify-center text-white font-bold">RM</div>
         <div>
-          <h1 class="text-xl font-semibold">Rumah Makan "Rasa Nusantara"</h1>
+          <h1 class="text-xl font-semibold">Rumah Makan "Memabukan"</h1>
           <p class="text-xs text-slate-500">Masakan rumahan, cita rasa otentik Indonesia</p>
         </div>
       </div>
@@ -45,8 +45,8 @@
     <!-- Hero -->
     <section class="max-w-6xl mx-auto px-6 pt-12 grid md:grid-cols-2 gap-8 items-center">
       <div>
-        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Selamat datang di <span class="text-rose-500">Rumah Makan Rasa Nusantara</span></h2>
-        <p class="mt-4 text-slate-600">Nikmati masakan rumahan otentik, bahan segar, dan resep turun-temurun. Buka setiap hari dari 10:00 - 22:00.</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Selamat datang di <span class="text-rose-500">Rumah Memabukan</span></h2>
+        <p class="mt-4 text-slate-600">Nikmati masakan dan Minuman otentik, bahan segar, dan resep turun-temurun. Buka setiap hari dari 21:00 - MABOK.</p>
 
         <div class="mt-6 flex gap-3">
           <a href="#menu" class="px-5 py-3 bg-rose-500 text-white rounded-lg shadow">Lihat Menu</a>
