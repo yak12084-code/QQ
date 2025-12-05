@@ -164,13 +164,15 @@
   <script>
     // Sample menu data (same items as earlier)
     const menu = [
-      { id: 1, name: 'Nasi Goreng Spesial', price: 35000, desc: 'Nasi goreng dengan ayam suwir, telur, dan sambal khas.' },
-      { id: 2, name: 'Ikan Bakar Rica', price: 60000, desc: 'Ikan bakar bumbu rica pedas, disajikan dengan lalapan.' },
-      { id: 3, name: 'Mie Kuah Jamur', price: 30000, desc: 'Mie kuah kaldu jamur yang hangat dan gurih.' },
-      { id: 4, name: 'Es Teh Gula Aren', price: 10000, desc: 'Es teh manis dengan gula aren pilihan.' }
+      { id: 1, name: 'ANGGUR MERAH', price: 35000, desc: 'Anggur Merah Buatan Nenek Moyang.' },
+      { id: 2, name: 'Beer Bintang', price: 40000, desc: 'Original.' },
+      { id: 3, name: 'Vodca', price: 730000, desc: 'Original.' },
+      { id: 4, name: 'Es Batu', price: 1000, desc: 'Original.' }
+      { id: 4, name: 'Sloki', price: 1000, desc: 'Original.' }
+    
     ];
 
-    function rupiah(n) { return 'Rp' + n.toLocaleString('id-ID'); }
+    function rupiah(n) { return '$' + n.toLocaleString('id-ID'); }
 
     const menuList = document.getElementById('menu-list');
     menu.forEach(item => {
